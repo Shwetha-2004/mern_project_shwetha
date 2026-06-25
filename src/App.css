@@ -1,131 +1,128 @@
-/* App.css */
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: 'Poppins', sans-serif;
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beauty Bliss</title>
+<style>	h1 {				background-color: #c48dc6;		color: #f8f8f8; padding: 60px;	text-align: center; position: relative;			background-image: url(shew2.jpg);
+}	body { margin: 0; padding: 30px;
 }
-
-/* Background */
-body {
-  min-height: 100vh;
-  background: linear-gradient(135deg, #6a11cb, #2575fc);
+.topnav {	padding: 30px 0; /* Added padding for better spacing */
 }
-
-/* Navbar */
-.navbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 20px 60px;
-  background: rgba(255,255,255,0.15);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(255,255,255,0.2);
+ 
+.topnav a { float: left; display: block; color: #352020;
+text-align: center; padding: 14px 16px;	text-decoration: none;
 }
-
-.navbar h1 {
-  color: white;
-  font-size: 28px;
+.topnav a:hover {
+background-color: #ddd;	color:
+rgb(116, 179, 243);
 }
-
-.navbar ul {
-  display: flex;
-  list-style: none;
-  gap: 25px;
+.container {	display: flex;	justify-content: center; flex-wrap: wrap;	 margin: 20px;		padding-top: 20px; /* Added padding to separate from navbar */
 }
-
-.navbar ul li a {
-  color: white;
-  text-decoration: none;
-  font-size: 17px;
-  font-weight: 500;
-  transition: 0.3s;
+.column {		flex: 1 1 30%; /* Flex grow, flex shrink, flex basis */	margin: 10px;	 max-width: 300px; /* Optional: set a maximum width */	text-align: center;
 }
-
-.navbar ul li a:hover {
-  color: #ffe600;
+.img-fluid { width: 100%; height: auto;
 }
-
-/* Container */
-.container {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 50px;
-  min-height: 85vh;
-  flex-wrap: wrap;
-  padding: 20px;
+p{
+text-align: center;
+font-size: large;
+}	footer{	background-color: rgb(132, 128, 200);
 }
-
-/* Form Card */
-.form-box {
-  width: 380px;
-  padding: 35px;
-  border-radius: 25px;
-  background: rgba(255,255,255,0.15);
-  backdrop-filter: blur(15px);
-  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
-  border: 1px solid rgba(255,255,255,0.2);
+table,th,td{ width: 100%; border:1px solid;
 }
-
-.form-box h2 {
-  text-align: center;
-  color: white;
-  margin-bottom: 25px;
-  font-size: 30px;
+.search-container input { padding: 5px;
+ 
 }
-
-/* Input Fields */
-.form-box input {
-  width: 100%;
-  padding: 15px;
-  margin: 12px 0;
-  border: none;
-  border-radius: 12px;
-  background: rgba(255,255,255,0.2);
-  color: white;
-  font-size: 15px;
+.header-options { position: absolute; left: 20px;	top:
+20px;	}	main { padding: 20px;
+}	section { margin-bottom: 40px;
 }
-
-.form-box input::placeholder {
-  color: #f1f1f1;
+.product {	border: 1px solid #fffbfb; padding: 15px;	 margin: 10px;
+text-align: center;	border-radius: 8px; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); display: inline-block;		width: calc(20% - 40px);	background-color: #020202; footer {		text-align: center;
+background-color: #333; /* Black */ color: white;	padding: 10px 0; margin-top: 20px;
 }
-
-.form-box input:focus {
-  outline: none;
-  background: rgba(255,255,255,0.3);
+.contact-info {	margin-top: 20px;
 }
-
-/* Button */
-.form-box button {
-  width: 100%;
-  padding: 15px;
-  margin-top: 15px;
-  border: none;
-  border-radius: 12px;
-  background: #ffffff;
-  color: #6a11cb;
-  font-size: 17px;
-  font-weight: bold;
-  cursor: pointer;
-  transition: 0.3s;
+.contact-info p { margin: 5px 0;
 }
-
-.form-box button:hover {
-  transform: translateY(-3px);
-  background: #ffe600;
-  color: #333;
+@media (max-width: 768px) {
+.product {
+width: calc(50% - 40px);
 }
-
-/* Mobile */
-@media(max-width: 768px) {
-  .container {
-    flex-direction: column;
-  }
-
-  .navbar {
-    flex-direction: column;
-    gap: 15px;
-  }
 }
+ 
+@media (max-width: 480px) {
+.product { width: 100%;
+}
+}
+</style>
+</head>
+<body>
+<h1>BEAUTY BLISS</h1>
+<div class="topnav">
+<a href="home">HOME</a>
+<a href="signin">SIGN IN</a>
+<a href="log up">LOG UP</a>
+<a href="#">BACK</a>
+</div>
+<div class="search-container">
+<input type="text" placeholder="Search...">
+</div>
+</header>
+<!-- Image Section in a Row with 3 Columns -->
+<div class="container">
+<div class="column">
+<img src="sham.jpeg" alt="shampoo" class="img-fluid">
+<h2>SHAMPOO</h2>
+<ol>
+<li>ALOE VERA SHAMPOO</li>
+<li>HIBISCUS SHAMPOO</li>
+<li>NEEM SHAMPOO</li>
+</ol>
+</div>
+<div class="column">
+<img src="soap.jpg" alt="organic soap" class="img-fluid">
+<h2>ORGANIC SOAPS</h2>
+<ul>
+<li>GOAT MILK</li>
+<li>RED WINE</li>
+<li>SANDALWOOD</li>
+ 
+</ul>
+</div>
+<div class="column">
+<img src="sh.jpg" alt="creams" class="img-fluid">
+<h2>CREAM</h2>
+<table>
+<tr>
+<th>1. SAFFRON CREAM</th>
+</tr>
+<tr>
+<th>2. PAPAYA CREAM </th>
+</tr>
+<tr>
+<th>3. CUCUMBER CREAM </th>
+</tr>
+</table>
+</div>
+<div class="column">
+<img src="eye.jpg" alt="eye care" class="img-fluid">
+<h2>EYE CREAM</h2>
+<ul>
+<li>BUTTER GEL</li>
+<li>CUCUMBER GEL</li>
+<li>COOLING EYE GEL</li>
+</ul>
+</div>
+</div>
+</div>
+<footer>
+<div class="contact-info">
+ 
+<p>D.NO.72C, ABC STREET, 1ST CROSS, GANDHIPURAM, COIMBATORE641012</p>
+<p>Email: <a href="mailto:beautybliss123@gmail.com" style="color: white;">beautybliss123@gmail.com</a></p>
+<p>Contact: 9876543210</p>
+</div>
+</footer>
+</body>
+</html>
